@@ -122,7 +122,7 @@ page(S, 'descargas', 'Descargas y uso sin conexión',
     icono='descarga')
 page(S, 'enlaces', 'Enlaces y recursos', h2('Oficiales') + enlaces(OFICIAL) + h2('Guías y comunidad') + enlaces(GUIAS) +
     h2('Recursos de TecnoJajulca (Eufrasio Cabrera)') + enlaces(JAJULCA) + h2('Recursos de Pedro Ruiz') + enlaces(PEDRO) + h2('Mis recursos') + enlaces(PROPIOS), icono='enlace')
-LIC = ('<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" target="_blank" rel="noopener">CC BY-NC 4.0</a>')
+LIC = ('<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>')
 IMAGENES = tabla(['Imagen', 'Dónde aparece', 'Fuente'], [
     ['Foto del Cutebot', 'Talleres › Cutebot', 'Captura del wiki de ELECFREAKS (wiki.elecfreaks.com)'],
     ['Diagrama de pines de Maqueen Lite', 'Talleres › Maqueen Lite', 'Captura del wiki de DFRobot (wiki.dfrobot.com/rob0148-en)'],
@@ -136,8 +136,9 @@ IMAGENES = tabla(['Imagen', 'Dónde aparece', 'Fuente'], [
 page(S, 'creditos', 'Créditos y licencias',
     h2('Licencia de este material') +
     P('Este material se comparte con licencia %s:' % LIC) +
-    ul(['<b>Puedes</b> copiarlos, compartirlos, adaptarlos y usarlos en tus clases.',
+    ul(['<b>Puedes</b> usarlos en tus clases y compartirlos tal cual.',
         '<b>Siempre citando al autor</b>: «micro:bit en el aula, Pablo Moraga» con el enlace a la web.',
-        '<b>Sin uso comercial</b>: no se pueden vender ni incluir en productos de pago.']) +
+        '<b>Sin uso comercial</b>: no se pueden vender ni incluir en productos de pago.',
+        '<b>Sin obras derivadas</b>: no se pueden modificar ni publicar versiones adaptadas.']) +
     P('Las imágenes de terceros de la tabla de abajo <b>no</b> forman parte de esa licencia: pertenecen a sus autores y se muestran citando la fuente.') +
     h2('Fuentes y herramientas') + CREDITOS + h2('Imágenes de terceros') + IMAGENES, icono='libro')

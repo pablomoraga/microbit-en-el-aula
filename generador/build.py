@@ -142,9 +142,9 @@ def nav_html(cur):
 HEADER = ('<header class="top"><a class="brand" href="{root}index.html"><img src="{root}img/icono.svg?v=' + VER + '" alt="" width="38" height="38">'
           '<span class="brand-t">micro:bit <em class="lapiz">en el aula</em></span></a><button class="menu-btn" type="button" aria-label="Abrir el menú">☰</button>'
           '<nav class="topnav">{links}</nav></header>')
-FOOTER = ('<footer class="foot"><p>© Pablo Moraga · Contenidos con licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" target="_blank" rel="noopener">CC BY-NC 4.0</a> · '
+FOOTER = ('<footer class="foot"><p>© Pablo Moraga · Contenidos con licencia <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a> · '
           '<a href="https://github.com/pablomoraga" target="_blank" rel="noopener">github.com/pablomoraga</a></p>'
-          '<p class="small">Puedes copiar, compartir y adaptar este material y sus programas siempre que cites a su autor (Pablo Moraga) y no lo uses con fines comerciales.</p>'
+          '<p class="small">Puedes usar y compartir este material y sus programas tal cual, siempre que cites a su autor (Pablo Moraga), sin fines comerciales y sin modificarlo.</p>'
           '<p class="small">micro:bit es una marca de la Micro:bit Educational Foundation. MakeCode es un proyecto de Microsoft. MicroBlocks es un proyecto de código abierto '
           '(sus bibliotecas se distribuyen con licencia MPL 2.0). Este material es independiente y no está vinculado a ninguna de estas organizaciones ni a los fabricantes de los kits.</p></footer>')
 
