@@ -67,6 +67,14 @@ GUIAS = [
     ('Wiki de ELECFREAKS', 'https://wiki.elecfreaks.com/en/microbit/', 'Guías y casos de Cutebot, Wonder Building Kit, Smart Agriculture Kit y más.'),
     ('Wiki de DFRobot', 'https://wiki.dfrobot.com', 'Documentación de Maqueen, Maqueen Plus y sus sensores.'),
 ]
+MICROBLOCKS = [
+    ('Aprende con MicroBlocks', 'https://learn.microblocks.fun/es/', 'Actividades oficiales paso a paso, con la web en español.'),
+    ('Otros recursos de MicroBlocks', 'https://learn.microblocks.fun/es/other-resources.html', 'Recopilación oficial de libros, guías, fichas y tutoriales de la comunidad.'),
+    ('The MicroBlocks microbook', 'https://microblocks.fun/book/', 'Libro de Bernat Romagosa con 15 proyectos para micro:bit (PDF gratuito, en inglés, CC BY-SA 4.0).'),
+    ('Referencia de bloques', 'https://wiki.microblocks.fun/reference_manual', 'Todos los bloques de MicroBlocks explicados con ejemplos (en inglés).'),
+    ('Bibliotecas', 'https://wiki.microblocks.fun/libraries', 'Documentación de las bibliotecas más usadas (en inglés).'),
+    ('Tutoriales de CoCube (F. Coca)', 'https://fgcoca.github.io/Robot_CoCube/', 'Ejemplos y documentación en español del robot CoCube con MicroBlocks.'),
+]
 JAJULCA = [
     ('TecnoJajulca', 'https://jajulca.eu', 'Portal de recursos de tecnología, robótica y programación de Eufrasio Cabrera.'),
     ('Programamos la microbit', 'https://jajulca.eu/microbit/', 'Retos del IES Aricel: gráficos, sensores, juegos, radio, estación meteorológica…'),
@@ -88,7 +96,7 @@ CREDITOS = ul([
     '<b>Kits y robots</b>: datos, puertos y funciones tomados del wiki de ELECFREAKS, del wiki de DFRobot y del código de sus extensiones oficiales de MakeCode.',
     '<b>Inteligencia artificial</b>: según la guía de usuario oficial de micro:bit CreateAI.',
     '<b>Recursos recomendados</b>: los recursos de Pedro Ruiz (pedroruizf) y de TecnoJajulca (jajulca.eu, Eufrasio Cabrera) se citan como referencia y enlace.',
-    '<b>Ideas de otros materiales</b>: algunas actividades parten de ideas de los retos de Pedro Ruiz, del <i>Manual de Programación micro:bit</i> de José Francisco Muñoz (Almeribot · Microes.org), del <i>Cuaderno de proyectos micro:bit</i> de Plan Ceibal y de las tarjetas de MicroBlocks. Cada una lo indica al final con «Idea inspirada en…».',
+    '<b>Ideas de otros materiales</b>: algunas actividades parten de ideas de los retos de Pedro Ruiz, del <i>Manual de Programación micro:bit</i> de José Francisco Muñoz (Almeribot · Microes.org), del <i>Cuaderno de proyectos micro:bit</i> de Plan Ceibal de las tarjetas de MicroBlocks y de <i>The MicroBlocks microbook</i> de Bernat Romagosa. Cada una lo indica al final con «Idea inspirada en…».',
 ])
 PROPIOS = [
     ('Conoce micro:bit', 'https://pablomoraga.github.io/conocemicrobit/', 'La placa V2 y misiones con MakeCode (eXeLearning).'),
@@ -120,7 +128,7 @@ page(S, 'descargas', 'Descargas y uso sin conexión',
         '<a href="https://microblocks.fun/download" target="_blank" rel="noopener">MicroBlocks</a> o la '
         '<a href="https://makecode.microbit.org/offline-app" target="_blank" rel="noopener">aplicación de MakeCode sin conexión</a> en el ordenador.'])),
     icono='descarga')
-page(S, 'enlaces', 'Enlaces y recursos', h2('Oficiales') + enlaces(OFICIAL) + h2('Guías y comunidad') + enlaces(GUIAS) +
+page(S, 'enlaces', 'Enlaces y recursos', h2('Oficiales') + enlaces(OFICIAL) + h2('Guías y comunidad') + enlaces(GUIAS) + h2('MicroBlocks') + enlaces(MICROBLOCKS) +
     h2('Recursos de TecnoJajulca (Eufrasio Cabrera)') + enlaces(JAJULCA) + h2('Recursos de Pedro Ruiz') + enlaces(PEDRO) + h2('Mis recursos') + enlaces(PROPIOS), icono='enlace')
 LIC = ('<a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>')
 IMAGENES = tabla(['Imagen', 'Dónde aparece', 'Fuente'], [

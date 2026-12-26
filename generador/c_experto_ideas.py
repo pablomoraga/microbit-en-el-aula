@@ -11,6 +11,7 @@ def idea(txt):
 ALMERIBOT = '«¿Hay continuidad?», del <i>Manual de Programación micro:bit</i> de José Francisco Muñoz (Almeribot · Microes.org)'
 PEDRO = '<i>Retos de Micro:bit + MakeCode</i>, de <a href="https://github.com/pedroruizf" target="_blank" rel="noopener">Pedro Ruiz Fernández</a>'
 CEIBAL = 'la actividad «Alerta cinturón» del <i>Cuaderno de proyectos micro:bit</i> de Plan Ceibal'
+LIBRO = '<i><a href="https://microblocks.fun/book/" target="_blank" rel="noopener">The MicroBlocks microbook</a></i>, de Bernat Romagosa (CC BY-SA 4.0)'
 MBK = 'la tarjeta «Comprobador de carga de batería» de MicroBlocks (microblocks.fun, CC BY-SA 4.0)'
 
 # =================================================================== Juegos
@@ -132,9 +133,9 @@ while True:
     else:
         display.show(Image.NO)
         music.pitch(880, 250)''',
-    ['Cuenta cuántas veces se ha abierto la caja.', 'Avisa por radio a otra placa en lugar de pitar.', 'Investiga qué objetos de clase tienen imán (estuches, tablets, altavoces).'],
+    ['Cuenta cuántas veces se ha abierto la caja.', 'Avisa por radio a otra placa en lugar de pitar.', 'Investiga qué objetos de clase tienen imán (estuches, tablets, altavoces).', 'Conviértelo en un «contador Geiger» de imanes: un clic corto que se repite más rápido cuanto más fuerte es el campo.'],
     group=R, icono='brujula', materiales=['Un imán pequeño (de nevera o de neodimio)', 'Cinta adhesiva'],
-    nota=box('ojo', 'Cuidado con los imanes', P('Los imanes de neodimio son muy fuertes: mantenlos lejos de tarjetas, móviles y marcapasos, y no los dejes al alcance de quien pueda tragárselos.')), fuente=idea(CEIBAL))
+    nota=box('ojo', 'Cuidado con los imanes', P('Los imanes de neodimio son muy fuertes: mantenlos lejos de tarjetas, móviles y marcapasos, y no los dejes al alcance de quien pueda tragárselos.')), fuente=idea(CEIBAL + ' y en el proyecto «Magnet Finder» de ' + LIBRO))
 
 # =================================================================== Cables de cocodrilo
 practica(S, 'C5', 'conduce-la-electricidad', '¿Conduce la electricidad?', 1, 'P2', '30 min', ['entradas digitales', 'ciencia'],
@@ -213,7 +214,7 @@ while True:
     ['Muestra una barra de 0 a 5 filas según la carga.', 'Mide las pilas usadas de la clase y haz una gráfica con los resultados.'],
     conexion=conexiones.pila(), group=C, icono='bateria', materiales=[COCO + ' (2)', 'Una resistencia de 1 kΩ', 'Pilas sueltas de 1,5 V (AA o AAA) nuevas y usadas'],
     nota=box('ojo', 'Solo pilas de 1,5 V', P('Prueba <b>solo una pila de 1,5 V cada vez</b> (AA, AAA, C o D). Nunca pilas de 9 V, pilas en serie, baterías de litio ni cargadores: '
-        'superan los 3,3 V que aguanta el pin y pueden estropear la placa. Repasa <a href="../conoce/precauciones.html">Precauciones y cuidados</a>.')), fuente=idea(MBK))
+        'superan los 3,3 V que aguanta el pin y pueden estropear la placa. Repasa <a href="../conoce/precauciones.html">Precauciones y cuidados</a>.')), fuente=idea(MBK + ' y en el proyecto «Battery Tester» de ' + LIBRO))
 
 # =================================================================== Sensores externos
 practica(S, 'S4', 'aparcamiento', 'Aparcamiento con barrera', 3, 'ESO', '50 min', ['servomotor', 'variables', 'contador'],
