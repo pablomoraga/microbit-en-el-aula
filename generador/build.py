@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common, makecode, placa, placa_pro, tarjetas, recortables
 from common import PAGES, e, P
 from iconos import icon, svg_file, logo_lapiz
-import c_empezar, c_conoce, c_comenzamos, c_comenzamos_mas, c_errores, c_matematicas, c_matematicas_primaria, c_experto, c_experto_mas, c_experto_ideas, c_talleres, c_kits, c_ia, c_celebrar, c_imprime, c_saber, conceptos
+import c_empezar, c_conoce, c_comenzamos, c_comenzamos_mas, c_errores, c_matematicas, c_matematicas_primaria, c_experto, c_experto_mas, c_experto_ideas, c_ideas_libro, c_talleres, c_kits, c_ia, c_celebrar, c_imprime, c_saber, conceptos
 conceptos.registrar()
 
 HERE = os.path.dirname(os.path.abspath(__file__))
